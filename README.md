@@ -1,15 +1,26 @@
-# Task Terminal (MVP scaffold)
+# Task Terminal
 
-Tablet-first Flutter app for a kiosk-style task execution surface. Stack: Flutter, Firebase (core/auth/firestore), Riverpod, go_router.
+I started this project to bring task management and team communication into a single tablet-friendly application.
 
-## Running
-1) `flutter pub get`
-2) Configure Firebase (`flutterfire configure`) and add generated `firebase_options.dart`.
-3) `flutter run -d chrome` or Android emulator/tablet.
+I built it using Flutter and Firebase. The initial version focused on the layout and navigation. I later added user accounts, task groups and communication between users.
 
-## Structure
-- `lib/app.dart`: Theme + router wiring.
-- `lib/core`: models, utilities (breakpoints, time, constants), widgets (responsive shell, task cards), services (repo interfaces for auth/tasks/comments/events/AI).
-- `lib/features`: auth gate + sign-in, manager dashboard mock, employee tasks mock, task detail shell, AI modal stubs, settings.
+## Features
 
-Day 1 focus: skeleton routing/theme, responsive layout helpers, Firestore schema constants, repository interfaces, and demo UI placeholders. Next steps: hook real Firestore streams, auth profile hydration, task CRUD flows, SLA timers, AI Cloud Functions.
+- Account registration and email verification
+- Task groups stored in Cloud Firestore
+- Team contacts and private messaging
+- Voice message recording and playback
+- User preferences and settings
+
+## Development
+
+The application is still under development. I use Riverpod for state management and GoRouter for navigation.
+
+Most of the application code is organized under `lib/features`, with shared models and services under `lib/core`.
+
+## Running locally
+
+1. Install Flutter.
+2. Run `flutter pub get`.
+3. Configure your Firebase project using `flutterfire configure`.
+4. Run `flutter run` with a supported device connected.
